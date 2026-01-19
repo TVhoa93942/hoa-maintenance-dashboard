@@ -1,0 +1,36 @@
+{
+  "name": "hoa-maintenance-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.21",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "lucide-react": "^0.294.0"
+  }
+}
+```
+
+---
+
+### Step 4: Save the file
+
+1. Press **Cmd + S**
+2. A save dialog will appear
+3. Navigate to your **hoa-dashboard** folder
+4. In the "Save As" field, type: **package.json**
+5. If you see a checkbox that says **"If no extension is provided, use .txt"** — **UNCHECK IT**
+6. Click **Save**
+
+---
+
+### Step 5: Confirm it worked
+
+Open Finder, go to your `hoa-dashboard` folder, and you should see:
+```
+package.json
